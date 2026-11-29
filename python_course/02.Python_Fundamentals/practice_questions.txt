@@ -1,0 +1,54 @@
+📘 Python Practice Questions – Session 2
+
+1️⃣ Create three variables using valid identifiers and print their values. Also, identify which identifiers are valid or invalid and explain why.
+
+name = "Rahul"
+2name = "Amit"
+first_name = "John"
+first-name = "David"
+_age = 25
+
+2️⃣ Write a Python program to demonstrate why keywords such as for, if, and class cannot be used as variable names.
+
+3️⃣ Write a Python program to demonstrate case sensitivity using the variables A and a.
+
+4️⃣ Create variables containing an integer, float, complex number, Boolean, string, and None. Print the value and type of each variable using type().
+
+5️⃣ Write a Python program to demonstrate the difference between True and "True". Print their values and data types.
+
+6️⃣ Write a Python program to demonstrate dynamic typing by assigning an integer and then a string to the same variable. Print the variable’s value and type after each assignment.
+
+7️⃣ Predict the output of the following code and explain why.
+
+a = 10
+b = 10.5
+c = 2 + 3j
+d = True
+e = "Python"
+f = None
+print(type(a))
+print(type(b))
+print(type(c))
+print(type(d))
+print(type(e))
+print(type(f))
+
+8️⃣ Create binary, octal, and hexadecimal numbers in Python. Print their decimal values using the print() function.
+
+9️⃣ Write a Python program to convert the following numbers into decimal values:
+
+• Binary: 1010
+• Octal: 12
+• Hexadecimal: A
+
+🔟 Predict the output of the following code and explain the difference between the values and their types.
+
+a = 0b1010
+b = 0o12
+c = 0xA
+print(a)
+print(b)
+print(c)
+print(type(a))
+print(type(b))
+print(type(c))

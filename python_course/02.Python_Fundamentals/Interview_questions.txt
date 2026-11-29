@@ -1,0 +1,21 @@
+📘 Python Interview Questions – Session 2
+
+1️⃣ What is an identifier in Python? What are the rules for creating valid identifiers? Give examples.
+
+2️⃣ What are Python keywords? Can we use keywords like for, if, and class as variable names? Why?
+
+3️⃣ What does it mean that Python is case-sensitive? Explain with an example using A and a.
+
+4️⃣ What are the basic data types in Python? Explain int, float, complex, bool, str, and NoneType with examples.
+
+5️⃣ What are container data types in Python? Name them and explain their purpose briefly.
+
+6️⃣ What is the difference between True and "True" in Python? Explain their data types.
+
+7️⃣ What is dynamic typing in Python? Can a variable store different types of values during program execution? Explain with an example.
+
+8️⃣ What is the difference between integer and floating-point numbers in Python? Give examples.
+
+9️⃣ What is the difference between decimal, binary, octal, and hexadecimal number systems? Which prefixes are used to represent binary, octal, and hexadecimal numbers in Python?
+
+🔟 What is the difference between None and False in Python? Explain their meanings and data types.
