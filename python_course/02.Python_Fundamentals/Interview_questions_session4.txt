@@ -1,0 +1,12 @@
+STRING INDEXING, SLICING AND PROPERTIES – INTERVIEW QUESTIONS
+
+1. What is the difference between positive indexing and negative indexing in a string? From where does each one start?
+2. In a string of length 8, what is the negative index of the first character and the positive index of the last character?
+3. What is slicing? How is it different from indexing?
+4. Explain the slicing syntax string[start:stop:step]. Why is the character at the stop index not included in the result?
+5. What are the default values of start, stop and step in slicing?
+6. What is the meaning of immutability? Why are strings called immutable?
+7. If we write city = "Pune" and then city = "Nagpur", the variable now shows a new value. Does this mean strings are mutable? Explain using id().
+8. What is the difference between a string and a list in terms of mutability? Give an example.
+9. What is the difference between the + operator and the * operator when used with strings?
+10. What do the in and not in operators return when used with strings? Give one real-life use case.

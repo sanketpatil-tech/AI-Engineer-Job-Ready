@@ -1,0 +1,26 @@
+PYTHON FUNDAMENTALS & STRINGS – PRACTICE QUESTIONS - Session 3
+
+1. Create five variables to store details of a product: product name (str), quantity (int), price (float), is_available (bool) and a discount_code with no value yet (None). Print each variable along with its type().
+
+2. In a single line, assign the values "Laptop", "Dell" and 55000 to three variables named item, brand and cost. Print all three in one print() statement.
+
+3. Create two variables x = 47 and y = 6. Print the result of all seven arithmetic operations (+, -, *, /, //, %, **) between them, and also print the type of each result.
+
+4. Create a variable total_minutes = 135. Using // and %, print how many hours and remaining minutes it makes (expected: 2 hours and 15 minutes).
+
+5. Create a variable number = 37. Using the % operator, print the remainder when it is divided by 2. Based on the result, write a comment saying whether the number is even or odd.
+
+6. Without running the code, write down the answers to the following expressions. Then run them in Python and check your answers:
+   a) 8 + 2 * 5
+   b) (8 + 2) * 5
+   c) 20 - 4 - 6 + 2
+   d) 3 * 2 ** 3
+   e) 50 / 5 * 2
+
+7. A shop sells a pen for 12 rupees. Write a program that calculates the total cost of buying 7 pens, then calculates the change if the customer pays with a 100 rupee note.
+
+8. Create a string using triple quotes that contains your name, your city and your favourite subject on three separate lines. Print it. Then write the same three lines using a single line string with \ at the end of each line and print it. Write a comment about the difference in the output.
+
+9. Create a string word = "Programming". Using positive indexing, print the first letter, the fifth letter and the last letter of the string. Then try to print word[20] and write a comment about the error you get.
+
+10. Create two variables city1 = "Delhi" and city2 = "Delhi". Print id() of both variables. Then create city3 = "Chennai" and print its id(). Write a comment about what you observe.

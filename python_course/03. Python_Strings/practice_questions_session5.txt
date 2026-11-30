@@ -1,0 +1,21 @@
+STRING BUILT-IN FUNCTIONS AND METHODS – PRACTICE QUESTIONS SESSION-5
+
+1. Create a string tweet = "Learning Python every day! #coding". Print the total number of characters using len(). Then check whether the tweet is within a limit of 30 characters and print an appropriate message.
+
+2. Create a string code = "Zebra@2026". Print the smallest and largest character using min() and max(). Then print the ord() value of both characters to explain the result.
+
+3. Write a program that asks the user to enter their first name. Using isalpha(), print "Valid name" if it contains only letters, otherwise print "Name should contain only letters".
+
+4. Write a program that asks the user to enter a 6-digit PIN code. Using isdigit() and len(), print "Valid PIN code" only if it contains only digits and has exactly 6 characters.
+
+5. Create a list of usernames: ["amit_01", "sneha123", "raj@kumar", "PRIYA"]. Using a for loop and isalnum(), print each username along with whether it is valid (only letters and numbers allowed).
+
+6. Create a string vehicle_no = "MH12AB1234". Using startswith(), check whether the vehicle is registered in Maharashtra ("MH"). Then create a string file_name = "report_final.pdf" and use endswith() to check whether it is a PDF file.
+
+7. Create a string password = "secret123". Using islower() and isupper(), print whether the password is fully lowercase, fully uppercase, or mixed case.
+
+8. Create a string sentence = "I like tea, my friend likes tea, and my mother also likes tea". Using find(), print the position of the first occurrence of "tea" and the position of "coffee". Write a comment explaining the result for "coffee".
+
+9. Create a string message = "Meeting is on Monday at 10 AM". Using replace(), change "Monday" to "Friday" and "10 AM" to "4 PM". Print both the original and the new message, and write a comment explaining why the original did not change.
+
+10. A user enters their email with extra spaces: email = "    rahul.verma@gmail.com   ". Print the email after using lstrip(), rstrip() and strip() separately, and print len() each time to show how many characters were removed.

@@ -1,0 +1,24 @@
+STRING INDEXING, SLICING AND PROPERTIES – PRACTICE QUESTIONS
+
+1. Create a string fruit = "watermelon". Print the first and last character using positive indexing, and then print the same two characters using negative indexing.
+
+2. Using the string fruit from Q1, print the 3rd character from the end using negative indexing. Then try to print fruit[-15] and write a comment about the error you get.
+
+3. Create a string course = "DataScience". Using slicing, print "Data" and "Science" separately.
+
+4. Create a string digits = "0123456789". Using slicing with a step value, print:
+   a) all the even digits (02468)
+   b) all the odd digits (13579)
+   c) every third digit starting from 0 (0369)
+
+5. Create a string email = "sneha.patil@gmail.com". Using slicing, print the username part (sneha.patil) and the domain part (gmail.com).
+
+6. Create a string date = "19-10-2026". Using slicing, print the day, month and year separately.
+
+7. Create a string language = "java". Try to change the first letter to "J" using language[0] = "J" and write a comment about the error. Then create a new string "Java" using concatenation and slicing (without typing the whole word again).
+
+8. Create a list scores = [45, 60, 75]. Print its id(), change the second value to 65, and print the list and its id() again. Do the same with a string variable, by assigning a new value to it. Write a comment comparing the id() results.
+
+9. Create three variables first_name = "Amit", last_name = "Sharma" and city = "Nashik". Using concatenation, print the sentence "Amit Sharma lives in Nashik". Then use the * operator to print a line of 30 "-" characters below the sentence.
+
+10. Create a string review = "The delivery was fast and the food was tasty". Using in and not in, check and print whether the words "fast", "cold" and "tasty" are present in the review. Also check whether the word "Fast" (with capital F) is present, and write a comment explaining the result.

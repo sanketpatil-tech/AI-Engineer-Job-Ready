@@ -1,0 +1,12 @@
+STRING BUILT-IN FUNCTIONS AND METHODS – INTERVIEW QUESTIONS SESSION-5
+
+1. What does the len() function return for a string? Does it count spaces and special characters?
+2. How do min() and max() work on a string? On what basis does Python decide which character is smaller or larger?
+3. What is the use of the ord() function? Why is "A" considered smaller than "a" in Python?
+4. What is the difference between a built-in function like len() and a string method like isalpha()? How is the calling syntax different?
+5. What is the difference between isalpha(), isdigit() and isalnum()? Give one example where each returns False.
+6. What do islower() and isupper() return for a string that contains both letters and numbers, for example "abc123"?
+7. Are startswith() and endswith() case-sensitive? Explain with an example.
+8. What does find() return if the substring is present more than once in the string? What does it return if the substring is not present?
+9. Does replace() change the original string? Explain your answer using the immutability of strings.
+10. What is the difference between lstrip(), rstrip() and strip()? Give a real-life situation where strip() is useful.

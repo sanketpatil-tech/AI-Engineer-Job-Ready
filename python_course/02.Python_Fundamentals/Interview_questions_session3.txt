@@ -1,0 +1,12 @@
+PYTHON FUNDAMENTALS & STRINGS – INTERVIEW QUESTIONS - Session 3
+
+1. What is a variable in Python? Do we need to declare the data type of a variable before using it? Explain.
+2. Name the basic data types in Python and give one example value for each (int, float, str, complex, bool).
+3. What is None in Python? What is the type of None?
+4. How can you assign values to multiple variables in a single line? Give an example.
+5. List all the arithmetic operators in Python and explain what each one does.
+6. What is the difference between division (/) and floor division (//)? What is the data type of the result in each case?
+7. What is the modulus (%) operator? Give a real-life example where it is useful.
+8. What is operator precedence? Write the order of precedence for the arithmetic operators, and explain what happens when two operators have the same precedence.
+9. What are the different ways to create a string in Python? When do we use triple quotes?
+10. What is indexing in a string? From which number does positive indexing start, and what happens if we use an index that does not exist?
