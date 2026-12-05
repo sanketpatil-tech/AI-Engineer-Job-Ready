@@ -1,0 +1,21 @@
+CONSOLE INPUT AND OUTPUT – PRACTICE QUESTIONS - SESSION 6
+
+1. Create variables for a book: title = "Wings of Fire", author = "APJ Abdul Kalam", pages = 180 and price = 299.5. Print all four values in a single print() statement.
+
+2. Using the variables from Q1, print all four values separated by " | ", and then print them again with each value on a new line using sep.
+
+3. Using the end parameter, print the words "Learn", "Code", "Repeat" on the same line with " -> " between them, using three separate print() statements.
+
+4. Create variables day = 23, month = 10 and year = 2026. Using the sep parameter, print the date in the format 23/10/2026 and then in the format 23-10-2026.
+
+5. Ask the user to enter their favourite movie and favourite food using input(). Print the message "Your favourite movie is <movie> and your favourite food is <food>".
+
+6. Ask the user to enter their age using input(). Print the entered value and its type(). Then convert it into an integer and print the type() again.
+
+7. Ask the user to enter the length and breadth of a rectangle as integers. Print the area and the perimeter of the rectangle.
+
+8. Ask the user to enter the price of an item as a decimal number (for example, 249.75) and the quantity as an integer. Print the total bill amount.
+
+9. Ask the user to enter their birth year. Calculate and print their age in the year 2026.
+
+10. Ask the user to enter marks for three subjects as integers. Print the total and the average marks, each on a new line, using a single print() statement with the sep parameter.

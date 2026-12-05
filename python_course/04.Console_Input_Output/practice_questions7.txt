@@ -1,0 +1,34 @@
+CONSOLE INPUT OUTPUT AND DECISION CONTROL – PRACTICE QUESTIONS - SESSION 7
+
+1. Create variables city = "Jaipur", temperature = 34 and humidity = 45.5. Print the sentence "Today in Jaipur the temperature is 34 degrees and humidity is 45.5%" using all four methods: comma separated, f-string, format() and string concatenation.
+
+2. Ask the user to enter a product name, its price and the quantity. Using an f-string, print a bill line in the format: "<product> x <quantity> = Rs. <total>".
+
+3. Without running the code, write down the result (True or False) of each expression. Then run them and check your answers:
+   a) 45 > 45
+   b) 45 >= 45
+   c) 7 != 7
+   d) "Mango" == "mango"
+   e) 100 < 99.9
+
+4. Ask the user to enter a number. Using an if block, print "Number is positive" only if the number is greater than 0. Print "Program finished" at the end, outside the if block.
+
+5. Ask the user to enter a number. Using an if-else block, print whether the number is even or odd.
+
+6. Ask the user to enter the total cart amount. If the amount is 500 or more, print "Free delivery", otherwise print how much more they need to add to get free delivery.
+
+7. Ask the user to enter the current battery percentage of their phone. If it is less than 20, print "Low battery, please charge", otherwise print "Battery is fine".
+
+8. Ask the user to enter their marks out of 100. Using an if-elif-else block, print the grade:
+   90 and above → Grade A
+   75 to 89 → Grade B
+   50 to 74 → Grade C
+   below 50 → Fail
+
+9. Ask the user to enter the temperature in degrees. Using an if-elif-else block, print:
+   below 10 → "Very cold"
+   10 to 24 → "Pleasant"
+   25 to 34 → "Warm"
+   35 and above → "Very hot"
+
+10. Ask the user to enter the number of units of electricity used. Calculate the bill using an if-elif-else block: up to 100 units → Rs. 5 per unit, 101 to 200 units → Rs. 7 per unit, above 200 units → Rs. 10 per unit. Print the final bill using the format() method.
