@@ -1,0 +1,21 @@
+STRING METHODS – PRACTICE QUESTIONS-SESSION 6
+
+1. Create a string skills = "Python Java SQL Excel PowerBI". Using split(), convert it into a list and print the list and the total number of skills using len().
+
+2. Create a string record = "Neha,22,Nagpur,BCA". Using split(sep=","), separate the values and print the name, age, city and course on separate lines using indexing.
+
+3. Create a string email = "kiran.joshi@yahoo.com". Using partition("@"), separate the username and the domain, and print both.
+
+4. Create a string path = "home/user/documents/notes.txt". Using split(sep="/"), print only the file name (the last part) using indexing.
+
+5. A user enters their name as name = "aNiL kUmAr". Print the name in lowercase, uppercase, swapped case, capitalized and title case.
+
+6. Create a list of city names typed by different users: ["PUNE", "mumbai", "NaShIk"]. Using a for loop, print each city in proper title case.
+
+7. Create two variables product = "Headphones" and price = 1499. Print the sentence "Headphones costs Rs. 1499" by joining the values with +. First try it without str() and write a comment about the error, then fix it using str().
+
+8. Create variables height = 5.8, items = 12 and value = 4+2j. Convert each into a string using str() and print the converted value along with its type().
+
+9. Create a list words = ["Practice", "makes", "a", "man", "perfect"]. Using join(), print the sentence with spaces, then with "-" between the words, and then with no space at all.
+
+10. Create a string sentence = "learning python is fun and useful". Using split(), title() and join(), convert it into "Learning-Python-Is-Fun-And-Useful" and print the result.
