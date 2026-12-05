@@ -1,0 +1,25 @@
+LOGICAL OPERATORS, CONDITIONAL EXPRESSION, ALL() AND ANY() – PRACTICE QUESTIONS- SESSION-8
+
+1. Without running the code, write down the result of each expression. Then run them and check your answers:
+   a) (10 > 5) and (3 > 7)
+   b) (10 > 5) or (3 > 7)
+   c) (4 == 4) and ("a" == "a")
+   d) (8 < 2) or (9 < 1)
+
+2. Ask the user to enter their username and password. Print "Login successful" only if the username is "admin" and the password is "Admin@2026", otherwise print "Invalid credentials".
+
+3. Ask the user to enter a number. Using the and operator, check whether the number is between 1 and 100 (both included) and print an appropriate message.
+
+4. Ask the user to enter the name of a day. Using the or operator, print "Gym is closed" if the day is "Sunday" or "Wednesday", otherwise print "Gym is open".
+
+5. Ask the user to enter their marks in Maths and Science. Print "Selected for Science Olympiad" only if both marks are 80 or above. Otherwise print "Not selected".
+
+6. Print the result of bool("yes"), bool("no"), bool(""), bool(" ") and bool("0"). Write a comment explaining each result.
+
+7. Ask the user to enter a number. Using a conditional expression (one-line if-else), print "Even" or "Odd".
+
+8. Ask the user to enter the price of a product. Using a conditional expression, store the discount in a variable: 10% if the price is above 1000, otherwise 0. Print the final price after the discount.
+
+9. A bank gives a loan only if all these conditions are true: age is 21 or above, monthly salary is 25000 or above, and the user already has a bank account ("yes"). Ask the user for these three details and use all() to print whether the loan is approved.
+
+10. A shop gives a free gift if any one of these conditions is true: the bill amount is 2000 or more, the customer is a premium member ("yes"), or today is the customer's birthday ("yes"). Ask the user for these three details and use any() to print whether the customer gets a free gift.

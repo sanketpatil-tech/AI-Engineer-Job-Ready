@@ -1,0 +1,23 @@
+DECISION CONTROL
+1. What is the difference between = and == in Python?
+2. What is the difference between an if block, an if-else block and an if-elif-else block?
+3. In an if-elif-else block, if more than one condition is True, how many blocks will run? Explain.
+4. Why is indentation important in an if block? What happens if the code inside the if block is not indented?
+
+
+
+LOGICAL OPERATORS, CONDITIONAL EXPRESSION, ALL() AND ANY() – INTERVIEW QUESTIONS SESSION-8
+
+1. What are logical operators in Python? Explain the and operator and the or operator.
+2. Write the truth table of the and operator for all four combinations of True and False.
+3. Write the truth table of the or operator for all four combinations of True and False.
+4. When should you use and, and when should you use or, while writing conditions? Give a real-life example of each.
+5. Why does bool("False") return True? Which string value gives False when converted using bool()?
+6. If a user enters "True" or "False" using input(), why is it wrong to convert it using bool()? What is the correct way to check the user's answer?
+7. What is a conditional expression (one-line if-else)? Write its syntax.
+8. What is the difference between a normal if-else block and a conditional expression? When is the conditional expression useful?
+9. What does the all() function return? How is it similar to the and operator?
+10. What does the any() function return? How is it similar to the or operator?
+
+
+6. What are comparison operators? Name all six and explain what each one checks.
