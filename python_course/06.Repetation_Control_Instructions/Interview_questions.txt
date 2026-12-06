@@ -1,0 +1,43 @@
+PYTHON REPETITION CONTROL INSTRUCTIONS – SESSION 9
+
+INTERVIEW QUESTIONS
+
+1. What are repetition control instructions in Python?
+
+2. Why do we use loops in Python?
+
+3. What is a while loop and when is it used?
+
+4. How does a while loop decide whether to continue its execution?
+
+5. Why is updating the loop-control variable important in a while loop?
+
+6. What happens if the condition of a while loop never becomes False?
+
+7. What is the purpose of the else block with a while loop?
+
+8. When does the else block of a while loop execute?
+
+9. What happens to the else block if the while loop is terminated using break?
+
+10. What is a for loop in Python?
+
+11. What is the main difference between a while loop and a for loop?
+
+12. What is a sequence in Python? Give examples of sequences used with a for loop.
+
+13. Can a for loop iterate through the characters of a string? How?
+
+14. Can a for loop iterate through the elements of a list and tuple?
+
+15. What is the purpose of the range() function?
+
+16. What are the start, stop, and step parameters of range()?
+
+17. Is the stop value included when using range()?
+
+18. What is the purpose of the break statement?
+
+19. What is the purpose of the continue statement?
+
+20. What is the difference between break and continue?

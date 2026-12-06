@@ -1,0 +1,25 @@
+LIST BASICS – PRACTICE QUESTIONS
+
+1. Create a homogeneous list of five city names and a heterogeneous list containing a student's name, roll number, percentage and whether they passed (True/False). Print both lists and their type().
+
+2. Create a list attendance = ["P", "A", "P", "P", "A", "P"] containing duplicates. Print the list and the total number of days using len().
+
+3. Create an empty list using [] and another using list(). Print both along with their type() and len().
+
+4. Create a list months = ["Jan", "Feb", "Mar", "Apr", "May", "Jun"]. Print the first and last month using positive indexing, and then using negative indexing.
+
+5. Using the months list from Q4, try to print months[6] and months[-7]. Write a comment about the error and why it occurs.
+
+6. Create a list scores = [12, 45, 67, 23, 89, 34, 56, 78]. Using slicing, print:
+   a) the first three scores
+   b) the last three scores
+   c) every second score starting from the first
+   d) the middle four scores
+
+7. Create a list ranks = [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]. Using slicing with a step, print only the odd numbers and then only the even numbers.
+
+8. Create a list fruits = ["apple", "banana", "cherry"]. Print its id(). Change "banana" to "mango" using indexing, then print the list and its id() again. Write a comment explaining what this shows.
+
+9. Create two lists morning_tasks = ["exercise", "breakfast"] and evening_tasks = ["study", "dinner"]. Combine them into a single list called daily_tasks using + and print it.
+
+10. Using the * operator, create a list of 7 zeros to store the daily expenses of a week. Then update the expense for Monday (index 0) to 250 and Sunday (last index) to 600 using indexing, and print the final list.

@@ -1,0 +1,12 @@
+LIST BASICS – INTERVIEW QUESTIONS
+
+1. What is a list in Python? How do you create one?
+2. What is the difference between a homogeneous list and a heterogeneous list? Give an example of each.
+3. Does a list allow duplicate elements? Does it maintain the order in which elements are added?
+4. What are the two ways to create an empty list?
+5. How does positive and negative indexing work in a list? In a list of 6 elements, what are the positive and negative indexes of the last element?
+6. What error do you get if you access an index that does not exist in a list?
+7. Explain the slicing syntax list[start:stop:step]. What are the default values of start, stop and step?
+8. What does it mean that a list is mutable? How can you prove it using id()?
+9. What is the difference between a list and a string in terms of mutability?
+10. What do the + and * operators do with lists? Do they change the original list or create a new one?
