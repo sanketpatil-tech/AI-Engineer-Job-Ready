@@ -1,0 +1,12 @@
+LIST BUILT-IN FUNCTIONS AND METHODS – INTERVIEW QUESTIONS
+
+1. What do len(), min(), max() and sum() return when used on a list? Which of these will not work on a list of strings?
+2. What is the difference between any() and all() when used on a list? What do they return for an empty list?
+3. What is the difference between sorted() and the sort() method? Which one changes the original list?
+4. What is the difference between reversed() and the reverse() method? Why do we use list() with reversed()?
+5. What is the difference between append(), insert() and extend()?
+6. What happens if you use insert() with an index that is larger than the length of the list?
+7. What is the difference between append() and extend() when you add another list, for example [7, 8]?
+8. What is the difference between remove() and pop()? What does pop() return, and what happens if you call pop() without an index?
+9. What do index() and count() do? What happens if you use index() for an element that is not in the list?
+10. How do you sort a list in descending order using sort()? Why does sort() give an error on a list like [10, "apple", 5]?

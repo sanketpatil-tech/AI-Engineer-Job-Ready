@@ -1,0 +1,21 @@
+SETS – PRACTICE QUESTIONS
+
+1. Create a homogeneous set of four programming languages and a heterogeneous set containing an int, a float, a string and a bool. Print both sets and their type().
+
+2. Create a list of roll numbers of students who attended a class: [101, 104, 101, 107, 104, 110, 101]. Convert it into a set to find the unique students who attended, and print the set and its length.
+
+3. Create a set flavours = {"vanilla", "chocolate", "mango"}. Try to print flavours[0] and write a comment about the error. Then print all flavours using a for loop.
+
+4. Print the hash() value of 25, "india" and (1, 2). Then try hash([1, 2]) and write a comment explaining why a list cannot be stored inside a set.
+
+5. Create a set using {1, True, 0, False, 1.0}. Print the set and its length, and write a comment explaining why some values disappeared.
+
+6. Create the string sentence = "she sells sea shells". Convert it into a set to find the unique characters. Then convert sentence.split() into a set to find the unique words. Print both.
+
+7. Create a set original = {"red", "green"}. Create an alias using = and a clone using copy(). Add "blue" to the alias and "yellow" to the clone. Print all three sets and write a comment explaining the result.
+
+8. Create an empty set named visited_cities. Ask the user to enter three city names one by one using input() and add each to the set. Print the set, and use not to print a message if the set is still empty.
+
+9. Create a set ratings = {4, 5, 3, 5, 4, 2}. Print the number of unique ratings, the highest and lowest rating, the sum of unique ratings, and the ratings in ascending order using sorted().
+
+10. Create a set guest_list = {"Anil", "Bina", "Chetan"}. Add "Deepa" using add(), add {"Esha", "Farhan"} using update(), remove "Bina" using remove(), and try to remove "Gaurav" using discard(). Print the set after every step. Finally, clear the set and print it.

@@ -1,0 +1,21 @@
+LIST BUILT-IN FUNCTIONS AND METHODS – PRACTICE QUESTIONS
+
+1. Create a list daily_steps = [4500, 8200, 6100, 10300, 7600, 3900, 9100]. Print the total steps of the week, the highest and lowest steps, and the average steps per day using len(), max(), min() and sum().
+
+2. Create a list names = ["Zoya", "aditya", "Meera", "Bhavesh"]. Print the result of min(), max() and sorted() on it, and write a comment explaining why "aditya" does not come first.
+
+3. Create a list notifications = [0, 0, 0, 0]. Use any() to check whether there is at least one new notification. Then change one value to 3 and check again.
+
+4. Create a list subject_marks = [67, 82, 0, 74, 90]. Use all() to check whether the student has scored more than 0 in every subject, and print an appropriate message.
+
+5. Create a list prices = [499, 120, 999, 250, 75]. Print the prices in ascending order using sorted() and in reverse order using reversed(). Then print the original list to show that it did not change.
+
+6. Create an empty list playlist = []. Add three songs one by one using append(). Then add a song at the beginning using insert(), and add two more songs from another list using extend(). Print the playlist after each step.
+
+7. Create a list queue = ["Ravi", "Sana", "Tushar", "Uma"]. Remove the first person in the queue using pop(0) and print the name of the removed person. Then remove "Tushar" using remove() and print the final queue.
+
+8. Create a list votes = ["A", "B", "A", "C", "B", "A", "C", "A"]. Using count(), print the number of votes for each candidate. Then print the position of the first vote for "C" using index().
+
+9. Create a list ages = [34, 18, 52, 27, 45, 19]. Sort it in ascending order using sort() and print it. Then sort it in descending order and print the top three ages using slicing.
+
+10. Create a list original_scores = [56, 78, 91, 43]. Make a copy using copy(), and on the copy, add 5 bonus marks to every score using a for loop with indexing. Reverse the copy using reverse(). Print both lists to show that the original list did not change.

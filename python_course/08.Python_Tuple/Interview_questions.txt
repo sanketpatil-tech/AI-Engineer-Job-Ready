@@ -1,0 +1,12 @@
+TUPLE – INTERVIEW QUESTIONS - Session 13
+
+1. What is a tuple in Python? How is it different from a list?
+2. Does a tuple allow duplicate elements and different data types? Give an example.
+3. What are the two ways to create an empty tuple?
+4. Why is (10) not a tuple, but (10,) is a tuple? How do you create a tuple with only one element?
+5. What does it mean that a tuple is immutable? What error do you get if you try to change an element of a tuple?
+6. If tuples are immutable, how can the + operator be used with tuples? Does it change the original tuple?
+7. What is the use of enumerate() in a for loop? What does the start parameter do?
+8. What does sorted() return when used on a tuple, a tuple or a list? How do you get the result back as a tuple?
+9. Which methods are available for a tuple? Why does a tuple not have methods like append() or remove()?
+10. In which real-life situations would you prefer a tuple over a list?

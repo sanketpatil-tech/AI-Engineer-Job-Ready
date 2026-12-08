@@ -1,0 +1,12 @@
+SETS – INTERVIEW QUESTIONS
+
+1. What is a set in Python? What are its main properties?
+2. Why does a set not allow duplicate elements? What role does hashing play in this?
+3. Why is a set called an unordered collection? Can the print order of a set be different from the order in which you wrote the elements?
+4. Why do indexing and slicing not work on a set? What error do you get?
+5. Why does {} create an empty dictionary and not an empty set? How do you create an empty set?
+6. A set is created as {1, True, 1.0, "1"}. How many elements will it contain and why?
+7. When you convert a string or a dictionary into a set, what does the set contain?
+8. What is the difference between aliasing and cloning in a set? How can you prove it using id() and the is operator?
+9. Why is checking whether an element is present using in usually faster in a set than in a list?
+10. What does sorted() return when used on a set? Can you use reversed() directly on a set? Explain.

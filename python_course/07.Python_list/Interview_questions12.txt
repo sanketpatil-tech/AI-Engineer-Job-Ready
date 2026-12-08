@@ -1,0 +1,12 @@
+LIST OPERATIONS (PART 2) – INTERVIEW QUESTIONS - PYTHON SESSION 11
+
+1. How can you convert a string, tuple, set, dictionary and range into a list? Which function is used?
+2. When you convert a dictionary into a list using list(), what does the list contain, keys or values?
+3. What is aliasing in a list? What happens to the original list when you change an element using the alias?
+4. What is cloning? How is list2 = list1.copy() different from list2 = list1?
+5. How do the in and not in operators work with a list? What do they return?
+6. What is the difference between the is operator and the == operator when comparing two lists?
+7. How can you check whether a list is empty using the not operator? Why does an empty list behave like False?
+8. How does Python compare two lists using < or >? Explain how it compares them element by element.
+9. Two lists [5, 1, 9] and [5, 2] are compared using <. Which one is smaller and why?
+10. If you convert a set into a list, can you predict the order of elements? Explain why.

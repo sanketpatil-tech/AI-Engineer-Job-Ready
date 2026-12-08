@@ -1,0 +1,21 @@
+TUPLE – PRACTICE QUESTIONS - Session 13
+
+1. Create a homogeneous tuple of five planet names and a heterogeneous tuple containing a movie's name, release year, rating and whether it is a hit (True/False). Print both tuples and their type().
+
+2. Create two variables, a = ("Python") and b = ("Python",). Print both values and their type(). Write a comment explaining the difference.
+
+3. Create a tuple seasons = ("Summer", "Monsoon", "Autumn", "Winter", "Spring"). Print the second season using positive indexing and the last season using negative indexing. Then print the first three seasons using slicing.
+
+4. Using the seasons tuple from Q3, print every season using a while loop with an index variable, and then using a for loop.
+
+5. Create a tuple toppers = ("Isha", "Rohan", "Fatima"). Using enumerate() with start=1, print the rank and name in the format "Rank 1: Isha".
+
+6. Create a tuple gps_location = (18.52, 73.85). Try to change the first value to 19.0 and write a comment about the error. Then create a new tuple with the updated location using slicing and concatenation.
+
+7. Create a list weekdays = ["Mon", "Tue", "Wed"], a string code = "XYZ" and a range range(10, 60, 10). Convert each into a tuple using tuple() and print the results.
+
+8. Create a tuple rgb_red = (255, 0, 0) and an alias rgb_alias = rgb_red. Print their id() and the result of rgb_red is rgb_alias. Then check whether "0" (as a string) and 0 (as a number) are present in the tuple using in, and write a comment about the results.
+
+9. Create a tuple temperatures = (31, 28, 35, 29, 33, 0, 30). Print the number of days, the highest and lowest temperature, and the average temperature. Use all() to check whether every value is non-zero, and print the temperatures in descending order as a tuple.
+
+10. Create a tuple lucky_draw = (7, 3, 7, 9, 1, 7, 3). Using count(), print how many times 7 and 3 appear. Using index(), print the position of the first 9. Then try index(5) and write a comment about the error.

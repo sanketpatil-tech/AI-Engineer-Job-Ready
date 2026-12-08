@@ -1,0 +1,25 @@
+LIST OPERATIONS (PART 2) – PRACTICE QUESTIONS -PYTHON SESSION 11
+
+1. Create a string word = "banana". Convert it into a list using list() and print it. Then convert the same string into a set and back into a list, and write a comment about what changed.
+
+2. Create a tuple marks = (88, 76, 91) and convert it into a list. Change the second mark to 80 in the list and print it. Write a comment explaining why you could not do this directly on the tuple.
+
+3. Create a dictionary capitals = {"Maharashtra": "Mumbai", "Gujarat": "Gandhinagar", "Karnataka": "Bengaluru"}. Convert it into a list and print it. Then use a for loop on this list to print each state and its capital.
+
+4. Using range(), create a list of all multiples of 5 from 5 to 50 and print it along with its length.
+
+5. Create a list team_a = ["Riya", "Aman", "Kunal"]. Create an alias team_b = team_a and a clone team_c = team_a.copy(). Replace "Aman" with "Neha" using team_b. Print all three lists and write a comment explaining the result.
+
+6. Using the lists from Q5, print the result of team_a is team_b, team_a is team_c, and team_a == team_c. Write a comment explaining why the last two results are different.
+
+7. Create a list menu = ["pizza", "burger", "pasta", "sandwich"]. Ask the user to enter a food item and, using in, print "Available" or "Not available".
+
+8. Create a list blocked_users = ["spam01", "fake_acc", "bot123"]. Ask the user for a username and, using not in, print "Access allowed" only if the username is not blocked.
+
+9. Create an empty list cart = []. Using not and an if-else block, print "Your cart is empty" or "You have items in your cart". Then add an item to the list using indexing or concatenation and check again.
+
+10. Without running the code, write down the result (True or False) of each comparison. Then run them and check your answers:
+    a) [1, 2, 3] < [1, 2, 4]
+    b) [10, 5] > [9, 50]
+    c) [3, 4] < [3, 4, 1]
+    d) ["apple"] < ["banana"]
